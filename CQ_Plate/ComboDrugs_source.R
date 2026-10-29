@@ -931,9 +931,9 @@ mainExec <- function(file_name, randomize = FALSE){
 }
 
 #TROUBLESHOOTING--------------
-mainwd <- "C:\\Users\\jornb\\Documents\\GitHub\\ot2-JB\\upstream (R) processors\\CQ_Plate\\"
-inputFile <- "JL_Trial_STK_20261027_OT2.xlsx"
-#inputFile <- "CQ_InputTemplate.xlsx"
-dqs <- mainExec(paste0(mainwd, inputFile), randomize = FALSE)
+# mainwd <- "C:\\Users\\jornb\\Documents\\GitHub\\ot2-JB\\upstream (R) processors\\CQ_Plate\\"
+# inputFile <- "JL_Trial_STK_20261027_OT2.xlsx"
+# #inputFile <- "CQ_InputTemplate.xlsx"
+# dqs <- mainExec(paste0(mainwd, inputFile), randomize = FALSE)
 
 #write.csv(robotCommands, paste0(mainwd, "/CommandList_test.csv"), row.names=F)
