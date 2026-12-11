@@ -882,7 +882,7 @@ main <- function(file_path, filename = ""){
 }
 
 # #TROUBLESHOOTING---------
-errMessage <<- ""
-fpath <- "C:\\Users\\jornb\\NextCloud\\Jorn Brink\\01.Opentrons\\qPCR test case 96 wells\\Test scripts\\"
-dataName <- "qPCR_template.xlsx"
-dqs <- main(paste(fpath, dataName, sep="//"))
+# errMessage <<- ""
+# fpath <- "C:\\Users\\jornb\\NextCloud\\Jorn Brink\\01.Opentrons\\qPCR test case 96 wells\\Test scripts\\"
+# dataName <- "qPCR_template.xlsx"
+# dqs <- main(paste(fpath, dataName, sep="//"))
